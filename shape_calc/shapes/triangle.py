@@ -15,7 +15,6 @@ class Triangle(Shape):
         self.c = c
  
 
-
     def __repr__(self) -> str:
         return f"Triangle(a = {self.a}, b = {self.b}, c = {self.c})"
 
@@ -45,3 +44,4 @@ class Triangle(Shape):
                 self.b + self.c > self.a): 
             raise ValueError("Неравенство треугольника не выполнено")
         return (self.a, self.b, self.c)
+
