@@ -15,7 +15,6 @@ class Rectangle(Shape):
         self.b = b
    
     
-
     def __repr__(self) -> str:
         return f"Rectangle(a = {self.a}, b = {self.b})"
 
@@ -38,4 +37,5 @@ class Rectangle(Shape):
         if self.a <= 0 or self.b <= 0:
             raise ValueError("Все стороны прямоугольника должны быть положительными числами")
         return True
+
         
